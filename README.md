@@ -807,9 +807,21 @@ graph.print_graph()
 
 <img width="311" height="107" alt="image" src="https://github.com/user-attachments/assets/c36e5f3d-5335-46ab-9813-f0a4d6f50248" />
 
-
 ---
 
 <div style="page-break-after: always;"></div>
 
 [Back to Index](#index)
+
+
+
+# Program 16: insert element at the end of an array
+
+## Aim
+to write a python prog to insert element at the end of an array
+
+## program
+
+
+```python
+
