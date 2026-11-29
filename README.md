@@ -814,7 +814,6 @@ graph.print_graph()
 [Back to Index](#index)
 
 
-
 # Program 16: insert element at the end of an array
 
 ## Aim
@@ -824,4 +823,23 @@ to write a python prog to insert element at the end of an array
 
 
 ```python
+To write a Python program to insert a new element at the end of an array and display the updated array.
+
+Program
+arr = list(map(int, input("Enter array elements: ").split()))
+element = int(input("Enter element to insert: "))
+
+arr.append(element)
+
+print("Updated array:", arr)
+
+```
+
+## sample output
+<img width="544" height="52" alt="image" src="https://github.com/user-attachments/assets/e5fc3efe-9f06-4b32-b814-7e9133204fcb" />
+
+
+[Back to Index](#index)
+
+
 
