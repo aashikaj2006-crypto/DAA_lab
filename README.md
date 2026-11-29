@@ -11,7 +11,7 @@
 
 <br>
 
-# PYTHON PROGRAMMING LAB
+# Design and Analysis of Algorithm Laboratory
 
 ### LAB RECORD
 
